@@ -29,8 +29,10 @@ All detailed modeling assumptions, control logic, and simulation results are doc
 
 ---
 
+<p align="center">
+  <img src="figures/system_architecture.png" width="650">
+</p>
 
----
 
 ## Dependency Notice
 
