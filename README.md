@@ -29,9 +29,16 @@ All detailed modeling assumptions, control logic, and simulation results are doc
 
 ---
 
+## System Architecture
+
+The figure below illustrates the overall structure of the chilled water plant model.
+Each unit integrates a cooling tower, chiller, plate heat exchanger (BPHE), and pumps,
+and supplies chilled water to the users through a closed-loop system.
+
 <p align="center">
   <img src="figures/system_architecture.png" width="650">
 </p>
+
 
 
 ## Dependency Notice
