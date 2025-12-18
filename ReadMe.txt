@@ -92,5 +92,3 @@ Email: peih2@rpi.edu
 ## Acknowledgment
 
 This project makes use of the open-source **IBPSA Buildings Library**, developed and maintained by Lawrence Berkeley National Laboratory (LBNL) and the Modelica community.
-
-
