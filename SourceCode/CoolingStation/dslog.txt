@@ -1,0 +1,43 @@
+Log-file of program ./dymosim
+(generated: Sun Dec 14 18:00:41 2025)
+
+dymosim started
+... "CoolingStation.SystemTestCase.Control.CoolingConditioon.Case1_fanspd_Tct" simulating
+... "dsin.txt" loading (dymosim input file)
+Warning: The following was detected at time: 0
+  In Case1_fanspd_Tct.coolingStation.singleChiller.chiller.BPHE: Q_flow_nominal is defined with the wrong sign. By convention, a positive value describes a heat flow from Medium1 to Medium2. The parameter T_a1_nominal should then be larger than T_a2_nominal.Future version of this library might enforce this convention and throw an error.
+  Failed condition: false
+
+Warning: The following was detected at time: 0
+  Sensor Case1_fanspd_Tct.coolingStation.singleChiller.chiller.senTem1 can lead to numerical problems if connected to a scalar fluid port.
+  Only connect it to a vectorized fluid port, such as used in 'Buildings.Fluid.MixingVolumes`.
+  See Buildings.Fluid.Sensors.UsersGuide for more information.
+  To disable this warning, set 'warnAboutOnePortConnection = false' in Case1_fanspd_Tct.coolingStation.singleChiller.chiller.senTem1.
+  Failed condition: false
+
+... "Case1_fanspd_Tct.mat" creating (simulation result file)
+
+Integration started at T = 0 using integration method DASSL
+(DAE multi-step solver (dassl/dasslrt of Petzold modified by Dassault Systemes))
+
+Integration terminated successfully at T = 1000
+   CPU-time for integration                : 0.108 seconds
+   CPU-time for one grid interval          : 0.216 milliseconds
+   CPU-time for initialization             : 0.839 seconds
+   Number of result points                 : 504
+   Number of grid points                   : 501
+   Number of accepted steps                : 253
+   Number of f-evaluations (dynamics)      : 552
+   Number of crossing function evaluations : 760
+   Number of Jacobian-evaluations          : 79
+   Number of model time events             : 0
+   Number of input time events             : 0
+   Number of state events                  : 1
+   Number of step events                   : 0
+   Minimum integration stepsize            : 1.32e-05
+   Maximum integration stepsize            : 54.4
+   Maximum integration order               : 5
+Calling terminal section
+... "dsfinal.txt" creating (final states)
+
+SUCCESSFUL simulation of CoolingStation.SystemTestCase.Control.CoolingConditioon.Case1_fanspd_Tct

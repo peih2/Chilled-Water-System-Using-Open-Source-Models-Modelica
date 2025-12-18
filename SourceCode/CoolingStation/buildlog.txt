@@ -1,0 +1,15 @@
+ 
+Compiling and linking the model (Visual C++). 
+ 
+64-bit mode activated. 
+Skipping creation of Distribution directory since code export disabled or not includes in license. 
+dsmodel.c
+e:\2025_cps_hengruipei_finalproject\2025_cps_hengruipei_finalproject\sourcecode\coolingstation\dsmodel.c(4468) : warning C4700: ????????????"state0_0"
+Microsoft (R) Incremental Linker Version 14.00.24247.2
+Copyright (C) Microsoft Corporation.  All rights reserved.
+
+/stack:0x500000 /MACHINE:X64 /NODEFAULTLIB:msvcrt.lib /NODEFAULTLIB:libcmtd.lib /NODEFAULTLIB:msvcrtd.lib /OPT:NOREF libdsdll.lib ModelicaIO.lib ModelicaMatIO.lib ModelicaStandardTables.lib zlib.lib legacy_stdio_definitions.lib 
+  
+ 
+Successful generation of Dymosim with DDE. 
+ 
